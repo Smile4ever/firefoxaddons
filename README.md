@@ -8,7 +8,7 @@ Extend the functionality of Firefox with cool addons
 | [Double Click On Page Goes Back](https://addons.mozilla.org/nl/firefox/addon/double-click-on-page-goes-back/) | [Smile4ever/Double-Click-On-Page-Goes-Back](https://github.com/Smile4ever/Double-Click-On-Page-Goes-Back) | Firefox | Manifest V3
 | [Erase Cookies Now](https://addons.mozilla.org/nl/firefox/addon/erase-cookies-now/) | [Smile4ever/Erase-Cookies-Now](https://github.com/Smile4ever/Erase-Cookies-Now) | Firefox, Chrome | Manifest V3
 | [FastNav](https://addons.mozilla.org/firefox/addon/fastnav/) | [Smile4ever/FastNav](https://github.com/Smile4ever/FastNav) | Firefox, Chrome | Manifest V3
-| [Get Archive](https://addons.mozilla.org/firefox/addon/get-archive/) | [Smile4ever/Get-Archive](https://github.com/Smile4ever/Get-Archive) | Firefox | Manifest V2 (to migrate)
+| [Get Archive](https://addons.mozilla.org/firefox/addon/get-archive/) | [Smile4ever/Get-Archive](https://github.com/Smile4ever/Get-Archive) | Firefox, Chrome | Manifest V3
 | [Link Investigator](https://addons.mozilla.org/firefox/addon/link-investigator/) | [Smile4ever/Link-Investigator](https://github.com/Smile4ever/Link-Investigator) | Firefox, Chrome | Manifest V3
 | [Middle Click On Page Closes Tab](https://addons.mozilla.org/firefox/addon/middle-click-on-page-close-tab/) | [Smile4ever/Middle-Click-On-Page-Closes-Tab](https://github.com/Smile4ever/Middle-Click-On-Page-Closes-Tab) | Firefox, Chrome | Manifest V3
 | [Neat URL](https://addons.mozilla.org/firefox/addon/neat-url/) | [Smile4ever/Neat-URL](https://github.com/Smile4ever/Neat-URL) | Firefox, Chrome | Manifest V3
