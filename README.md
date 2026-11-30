@@ -7,7 +7,6 @@ Extend the functionality of Firefox with cool addons
 | [Double Click On Page Closes Tab](https://addons.mozilla.org/nl/firefox/addon/double-click-on-page-close-tab/) | [Smile4ever/Double-Click-On-Page-Closes-Tab](https://github.com/Smile4ever/Double-Click-On-Page-Closes-Tab) | Firefox | Manifest V3
 | [Double Click On Page Goes Back](https://addons.mozilla.org/nl/firefox/addon/double-click-on-page-goes-back/) | [Smile4ever/Double-Click-On-Page-Goes-Back](https://github.com/Smile4ever/Double-Click-On-Page-Goes-Back) | Firefox | Manifest V3
 | [Erase Cookies Now](https://addons.mozilla.org/nl/firefox/addon/erase-cookies-now/) | [Smile4ever/Erase-Cookies-Now](https://github.com/Smile4ever/Erase-Cookies-Now) | Firefox, Chrome | Manifest V3
-| [Fast Delete](https://addons.mozilla.org/firefox/addon/fast-delete/) | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/Fast%20Delete-webext) | Firefox | Manifest V2 (to migrate)
 | [FastNav](https://addons.mozilla.org/firefox/addon/fastnav/) | [Smile4ever/FastNav](https://github.com/Smile4ever/FastNav) | Firefox, Chrome | Manifest V3
 | [Get Archive](https://addons.mozilla.org/firefox/addon/get-archive/) | [Smile4ever/Get-Archive](https://github.com/Smile4ever/Get-Archive) | Firefox | Manifest V2 (to migrate)
 | [Link Investigator](https://addons.mozilla.org/firefox/addon/link-investigator/) | [Smile4ever/Link-Investigator](https://github.com/Smile4ever/Link-Investigator) | Firefox | Manifest V2 (to migrate)
@@ -20,7 +19,6 @@ XUL Add-ons:
 | Description page | Source code | Browsers | Technology
 | ---------------- | ----------- | -------- | --------------------------
 | Delete Tab XUL | [Smile4ever/Delete-Tab-XUL](https://github.com/Smile4ever/Delete-Tab-XUL) | Firefox | XUL
-| Fast Delete XUL | firefoxaddons | Firefox | XUL
 | Get Archive XUL | firefoxaddons | Firefox | XUL
 | [Multi Links Plus](https://addons.palemoon.org/addon/multi-links-plus/) | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/Multi%20Links%20Plus) | Firefox | XUL (no port available)
 | Translate Now XUL | [Source code](https://github.com/Smile4ever/Smile4ever/Translate-Now-XUL) | Firefox | XUL
