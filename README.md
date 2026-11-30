@@ -21,7 +21,7 @@ XUL Add-ons:
 | ---------------- | ----------- | -------- | --------------------------
 | Delete Tab XUL | [Smile4ever/Delete-Tab-XUL](https://github.com/Smile4ever/Delete-Tab-XUL) | Firefox | XUL
 | Fast Delete XUL | firefoxaddons | Firefox | XUL
-| Get Archive XUL | [Smile4ever/Get-Archive (xul)](https://github.com/Smile4ever/Get-Archive/tree/main/xul) | Firefox | XUL
+| Get Archive XUL | firefoxaddons | Firefox | XUL
 | [Multi Links Plus](https://addons.palemoon.org/addon/multi-links-plus/) | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/Multi%20Links%20Plus) | Firefox | XUL (no port available)
 | Translate Now XUL | [Source code](https://github.com/Smile4ever/Smile4ever/Translate-Now-XUL) | Firefox | XUL
 
