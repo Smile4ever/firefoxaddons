@@ -19,6 +19,8 @@ XUL Add-ons:
 | Description page | Source code | Browsers | Technology
 | ---------------- | ----------- | -------- | --------------------------
 | Delete Tab XUL | [Smile4ever/Delete-Tab-XUL](https://github.com/Smile4ever/Delete-Tab-XUL) | Firefox | XUL
+| FastNav XUL | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/FastNav-xul) | Firefox | XUL
 | Get Archive XUL | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/GetArchive-xul) | Firefox | XUL
 | [Multi Links Plus](https://addons.palemoon.org/addon/multi-links-plus/) | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/Multi%20Links%20Plus) | Firefox | XUL (no port available)
+| Scrollkey XUL | [Source code](https://github.com/Smile4ever/firefoxaddons/tree/master/Scrollkey-xul) | Firefox | XUL
 
