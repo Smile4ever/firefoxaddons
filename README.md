@@ -11,7 +11,7 @@ Extend the functionality of Firefox with cool addons
 | [Get Archive](https://addons.mozilla.org/firefox/addon/get-archive/) | [Smile4ever/Get-Archive](https://github.com/Smile4ever/Get-Archive) | Firefox, Chrome | Manifest V3
 | [Link Investigator](https://addons.mozilla.org/firefox/addon/link-investigator/) | [Smile4ever/Link-Investigator](https://github.com/Smile4ever/Link-Investigator) | Firefox, Chrome | Manifest V3
 | [Middle Click On Page Closes Tab](https://addons.mozilla.org/firefox/addon/middle-click-on-page-close-tab/) | [Smile4ever/Middle-Click-On-Page-Closes-Tab](https://github.com/Smile4ever/Middle-Click-On-Page-Closes-Tab) | Firefox, Chrome | Manifest V3
-| Multi Links Plus | [Smile4ever/Multi-Links-Plus](https://github.com/Smile4ever/Multi-Links-Plus) | Firefox, Chrome | Manifest V3
+| [Multi Links Plus](https://addons.mozilla.org/firefox/addon/multi-links-plus/) | [Smile4ever/Multi-Links-Plus](https://github.com/Smile4ever/Multi-Links-Plus) | Firefox, Chrome | Manifest V3
 | [Neat URL](https://addons.mozilla.org/firefox/addon/neat-url/) | [Smile4ever/Neat-URL](https://github.com/Smile4ever/Neat-URL) | Firefox, Chrome | Manifest V3
 | [Scrollkey](https://addons.mozilla.org/firefox/addon/scrollkey/) | [Smile4ever/Scrollkey](https://github.com/Smile4ever/Scrollkey) | Firefox | Manifest V3
 | [Translate Now](https://addons.mozilla.org/firefox/addon/translate-now/) | [Smile4ever/Translate-Now](https://github.com/Smile4ever/Translate-Now) | Firefox | Manifest V3
